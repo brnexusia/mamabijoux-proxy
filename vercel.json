@@ -1,6 +1,10 @@
 {
   "rewrites": [
     {
+      "source": "/mama-acessorios/:path*",
+      "destination": "https://shopvax.com.br/mama-acessorios/:path*"
+    },
+    {
       "source": "/_next/:path*",
       "destination": "https://shopvax.com.br/_next/:path*"
     },
