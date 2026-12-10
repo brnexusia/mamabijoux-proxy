@@ -1,20 +1,11 @@
 {
   "rewrites": [
-    {
-      "source": "/mama-acessorios/:path*",
-      "destination": "https://shopvax.com.br/mama-acessorios/:path*"
-    },
-    {
-      "source": "/_next/:path*",
-      "destination": "https://shopvax.com.br/_next/:path*"
-    },
-    {
-      "source": "/",
-      "destination": "https://shopvax.com.br/mama-acessorios"
-    },
-    {
-      "source": "/:path*",
-      "destination": "https://shopvax.com.br/mama-acessorios/:path*"
-    }
+    { "source": "/assets/:path*", "destination": "https://shopvax.com.br/assets/:path*" },
+    { "source": "/media/:path*", "destination": "https://shopvax.com.br/media/:path*" },
+    { "source": "/api/:path*", "destination": "https://shopvax.com.br/api/:path*" },
+    { "source": "/favicon.svg", "destination": "https://shopvax.com.br/favicon.svg" },
+    { "source": "/shopvax-icon-180.png", "destination": "https://shopvax.com.br/shopvax-icon-180.png" },
+    { "source": "/", "destination": "https://shopvax.com.br/mama-acessorios" },
+    { "source": "/:path*", "destination": "https://shopvax.com.br/mama-acessorios/:path*" }
   ]
 }
